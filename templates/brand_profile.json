@@ -1,0 +1,12 @@
+{
+  "brand_name": "ExampleCo",
+  "voice": "professional, helpful, slightly witty",
+  "banned_phrases": [
+    "guarantee",
+    "best in market"
+  ],
+  "hashtags": [
+    "#Example",
+    "#Brand"
+  ]
+}
